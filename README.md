@@ -10,7 +10,7 @@ I'm a **Data Science** student at **Al-Azhar University** and an **Operation Tea
 -  Reach out to me on [LinkedIn](https://www.linkedin.com/in/ziad-hosny-345a8140a)
 
 ---
-## 💻:
+## Tec :
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
 ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
 ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
