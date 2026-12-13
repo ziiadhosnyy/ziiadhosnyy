@@ -1,13 +1,13 @@
 # Hi there 👋, I'm Ziad Hosny
 
-## 👨‍💻 About Me
+## About Me
 I'm a **Data Science** student at **Al-Azhar University** and an **Operation Team Member at Paymob**. I'm passionate about turning data into actionable insights, writing clean and efficient code, and building strong foundations in **Data Structures, Algorithms, and Machine Learning**.
 
-- 🔭 Currently working on **Data Science & Programming projects**
-- 🌱 Currently learning **Data Analysis, Machine Learning, and Problem Solving**
-- 💻 Experienced with **Python, C++, Java, and SQL**
-- 🤝 Open to collaborating on **Data Science & Software Development** projects
-- 📫 Reach out to me on [LinkedIn](https://www.linkedin.com/in/ziad-hosny-345a8140a)
+-  Currently working on **Data Science & Programming projects**
+-  Currently learning **Data Analysis, Machine Learning, and Problem Solving**
+-  Experienced with **Python, C++, Java, and SQL**
+-  Open to collaborating on **Data Science & Software Development** projects
+-  Reach out to me on [LinkedIn](https://www.linkedin.com/in/ziad-hosny-345a8140a)
 
 ---
 ## 💻:
